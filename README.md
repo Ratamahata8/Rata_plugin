@@ -1,1 +1,0 @@
-# Rata_plugin
