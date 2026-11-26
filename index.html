@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#110f14">
+  <meta name="description" content="Rata Tools — плагины для моушн-дизайна в Adobe After Effects. Посмотрите демо Signature Flow и превью каруселей Rata Motion.">
+  <meta property="og:title" content="Rata Tools — плагины для After Effects">
+  <meta property="og:description" content="Анимация подписи и карусели карточек в After Effects.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://rata-tools-ae-store.saltydolphin8.chatgpt.site">
+  <meta property="og:image" content="https://rata-tools-ae-store.saltydolphin8.chatgpt.site/assets/signature-hero.webp">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23c9b0ff'/%3E%3Cpath d='M8 8h8v8H8zm8 8h8v8h-8zm2-8h6v6h-6zM8 18h6v6H8z' fill='%23110f14'/%3E%3C/svg%3E">
+  <link rel="preload" href="assets/rata-display.woff" as="font" type="font/woff" crossorigin>
+  <link rel="stylesheet" href="styles.css">
+  <script src="site.js" defer></script>
+  <title>Rata Tools — плагины для After Effects</title>
+</head>
+<body>
+  <a class="skip-link" href="#main">К содержанию</a>
+  <header class="topbar shell">
+    <a class="wordmark" href="./" aria-label="Rata Tools, главная"><span class="mark" aria-hidden="true"></span>RATA<span class="wordmark-tools">TOOLS</span></a>
+    <nav aria-label="Основная навигация">
+      <a href="#catalog">Плагины</a>
+      <a href="#demo">Демо</a>
+      <a href="#faq">FAQ</a>
+    </nav>
+    <a class="header-contact" href="https://t.me/ratama_bot" target="_blank" rel="noopener">Связаться</a>
+  </header>
+  <main id="main" class="shell">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-content">
+        <h1 id="hero-title"><span>Плагины для</span><span class="accent">After Effects</span></h1>
+        <p>Анимируйте подписи и собирайте карусели карточек прямо в After Effects.</p>
+        <div class="actions">
+          <a class="button primary" href="#catalog">В каталог</a>
+          <button class="button secondary" type="button" data-open="video-dialog"><span class="play-icon" aria-hidden="true"></span> Смотреть демо</button>
+        </div>
+      </div>
+      <button class="hero-visual visual-frame" type="button" data-open="video-dialog" aria-label="Смотреть демо Signature Flow">
+        <img src="assets/signature-hero.webp" width="1536" height="1024" alt="" fetchpriority="high">
+        <span class="hero-label">SIGNATURE FLOW</span>
+        <span class="hero-ae" aria-hidden="true">AE</span>
+        <span class="register register-top" aria-hidden="true">+</span>
+        <span class="register register-bottom" aria-hidden="true">+</span>
+        <span class="hero-control"><span class="play-icon" aria-hidden="true"></span> Демо <span class="hero-duration">00:30</span></span>
+      </button>
+    </section>
+    <section class="section catalog" id="catalog" aria-labelledby="catalog-title">
+      <div class="section-head">
+        <h2 id="catalog-title">Каталог плагинов</h2>
+      </div>
+      <div class="product-grid">
+        <article class="product">
+          <button class="product-art signature-art" type="button" data-open="signature-dialog" aria-label="Подробнее о Signature Flow">
+            <img src="assets/signature-panel.webp" width="760" height="504" loading="lazy" alt="">
+          </button>
+          <div class="product-info">
+            <p class="product-tag">Анимация подписи</p>
+            <h3>Signature Flow</h3>
+            <p>Обведите подпись по скану, настройте толщину и темп росчерков и перенесите анимацию в AE.</p>
+            <button class="text-button" type="button" data-open="signature-dialog">Подробнее</button>
+          </div>
+        </article>
+        <article class="product">
+          <button class="product-art motion-art" type="button" data-open="motion-dialog" aria-label="Подробнее о Rata Motion">
+            <span class="card-fan" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></span>
+          </button>
+          <div class="product-info">
+            <p class="product-tag">Карусели карточек</p>
+            <h3>Rata Motion</h3>
+            <p>Панель в разработке. Собирайте карусели из слоёв композиции и настраивайте движение карточек.</p>
+            <button class="text-button" type="button" data-open="motion-dialog">Подробнее</button>
+          </div>
+        </article>
+      </div>
+    </section>
+    <section class="section demo" id="demo" aria-labelledby="demo-title">
+      <button type="button" class="demo-screen" data-open="video-dialog" aria-label="Воспроизвести ролик Signature Flow">
+        <img src="assets/signature-demo.webp" width="960" height="540" alt="" loading="lazy">
+        <span class="demo-play"><span class="play-icon" aria-hidden="true"></span></span>
+      </button>
+      <div class="demo-copy">
+        <p class="product-tag">Демо Signature Flow</p>
+        <h2 id="demo-title">От скана до анимации</h2>
+        <ol class="workflow">
+          <li>Загрузите скан и обведите росчерки.</li>
+          <li>Задайте порядок, толщину и темп написания.</li>
+          <li>Создайте анимацию в композиции After Effects.</li>
+        </ol>
+        <button class="text-button" type="button" data-open="video-dialog">Смотреть ролик <span class="mono">· 30 сек</span></button>
+      </div>
+    </section>
+    <section class="section faq" id="faq" aria-labelledby="faq-title">
+      <h2 id="faq-title">Вопросы</h2>
+      <div class="questions">
+        <details>
+          <summary>Какая версия After Effects нужна?</summary>
+          <p>Текущая сборка Signature Flow предназначена для After Effects 2024. Совместимость Rata Motion уточняется.</p>
+        </details>
+        <details>
+          <summary>Что переносится в композицию из Signature Flow?</summary>
+          <p>Векторные слои с анимацией написания. Кривые и ключи можно редактировать в After Effects.</p>
+        </details>
+        <details>
+          <summary>Где узнать цену и условия покупки?</summary>
+          <p>Цены на витрине пока не опубликованы. Оставьте заявку в Telegram, чтобы узнать о доступности нужного плагина.</p>
+        </details>
+      </div>
+    </section>
+    <section class="contact" aria-labelledby="contact-title">
+      <div><h2 id="contact-title">Покупка и доступность</h2><p>Узнайте цену и условия для нужного плагина.</p></div>
+      <a class="button primary" href="https://t.me/ratama_bot" target="_blank" rel="noopener">Написать в Telegram</a>
+    </section>
+  </main>
+  <footer class="footer shell">
+    <a class="wordmark" href="./" aria-label="Rata Tools, главная"><span class="mark" aria-hidden="true"></span>RATA<span class="wordmark-tools">TOOLS</span></a>
+    <p>Плагины для Adobe After Effects</p>
+  </footer>
+
+  <dialog id="video-dialog" class="dialog video-dialog" aria-labelledby="video-title">
+    <div class="dialog-head">
+      <h2 id="video-title">Демо Signature Flow</h2>
+      <form method="dialog"><button class="icon-button" aria-label="Закрыть">×</button></form>
+    </div>
+    <video controls playsinline preload="none" poster="assets/signature-demo.webp" src="assets/signature-demo.mp4" aria-label="Демонстрация Signature Flow"></video>
+  </dialog>
+  <dialog id="signature-dialog" class="dialog" aria-labelledby="signature-title">
+    <div class="dialog-head">
+      <h2 id="signature-title">Signature Flow</h2>
+      <form method="dialog"><button class="icon-button" aria-label="Закрыть">×</button></form>
+    </div>
+    <div class="dialog-content">
+      <p class="product-tag">After Effects 2024</p>
+      <p>Редактор кривых Безье для анимации подписи поверх скана или изображения.</p>
+      <ul>
+        <li>Настройте порядок росчерков, скорость и толщину линии.</li>
+        <li>Добавьте светящийся хвост и затухающее покачивание на выбранных участках.</li>
+        <li>Создайте векторную анимацию в AE и сохраните исходный проект в JSON.</li>
+      </ul>
+      <div class="actions">
+        <a class="button primary" href="https://t.me/ratama_bot" target="_blank" rel="noopener">Запросить условия</a>
+        <button type="button" class="button secondary" data-open="video-dialog"><span class="play-icon" aria-hidden="true"></span> Смотреть демо</button>
+      </div>
+    </div>
+  </dialog>
+  <dialog id="motion-dialog" class="dialog" aria-labelledby="motion-title">
+    <div class="dialog-head">
+      <h2 id="motion-title">Rata Motion</h2>
+      <form method="dialog"><button class="icon-button" aria-label="Закрыть">×</button></form>
+    </div>
+    <div class="dialog-content">
+      <p class="product-tag">В разработке</p>
+      <p>Панель для сборки и анимации каруселей карточек в After Effects. На превью показан принцип движения карточек через центральную позицию.</p>
+      <div class="carousel-demo" id="carousel-demo" role="img" aria-label="Превью карусели из семи карточек" aria-describedby="carousel-value">
+        <span aria-hidden="true"></span><span aria-hidden="true"></span><span aria-hidden="true"></span><span aria-hidden="true"></span><span aria-hidden="true"></span><span aria-hidden="true"></span><span aria-hidden="true"></span>
+      </div>
+      <label class="carousel-label" for="carousel-position">Положение карусели <output id="carousel-value" for="carousel-position">4 / 7</output></label>
+      <input id="carousel-position" type="range" min="1" max="7" step="0.1" value="4">
+      <a class="button primary" href="https://t.me/ratama_bot" target="_blank" rel="noopener">Узнать о доступности</a>
+    </div>
+  </dialog>
+</body>
+</html>
